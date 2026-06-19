@@ -1,0 +1,31 @@
+{"date":"2026-06-18T11:45:56.108Z","method":"POST","url":"/products","query":{},"userAgent":"vscode-restclient"}
+{"date":"2026-06-18T11:46:04.210Z","method":"GET","url":"/products","query":{},"userAgent":"vscode-restclient"}
+{"date":"2026-06-18T11:47:32.722Z","method":"POST","url":"/products","query":{},"userAgent":"vscode-restclient"}
+{"date":"2026-06-18T11:50:41.157Z","method":"POST","url":"/products","query":{},"userAgent":"vscode-restclient"}
+{"date":"2026-06-18T11:56:44.124Z","method":"POST","url":"/products","query":{},"userAgent":"vscode-restclient"}
+{"date":"2026-06-18T11:57:34.286Z","method":"GET","url":"/products","query":{},"userAgent":"vscode-restclient"}
+{"date":"2026-06-18T11:57:40.269Z","method":"GET","url":"/products/search?category=electronics","query":{"category":"electronics"},"userAgent":"vscode-restclient"}
+{"date":"2026-06-18T11:57:43.580Z","method":"GET","url":"/products/search?name=lenovo","query":{"name":"lenovo"},"userAgent":"vscode-restclient"}
+{"date":"2026-06-18T11:57:49.592Z","method":"PUT","url":"/products/6a33dcfc229e7de111ae3705","query":{},"userAgent":"vscode-restclient"}
+{"date":"2026-06-18T11:58:06.112Z","method":"DELETE","url":"/products/6a33dcfc229e7de111ae3705","query":{},"userAgent":"vscode-restclient"}
+{"date":"2026-06-18T11:58:08.847Z","method":"POST","url":"/products","query":{},"userAgent":"vscode-restclient"}
+{"date":"2026-06-18T11:58:19.355Z","method":"DELETE","url":"/products/6a33dd50229e7de111ae3707","query":{},"userAgent":"vscode-restclient"}
+{"date":"2026-06-18T11:58:21.022Z","method":"GET","url":"/products","query":{},"userAgent":"vscode-restclient"}
+{"date":"2026-06-19T06:44:58.265Z","method":"POST","url":"/products","query":{},"userAgent":"vscode-restclient"}
+{"date":"2026-06-19T06:45:04.286Z","method":"GET","url":"/products","query":{},"userAgent":"vscode-restclient"}
+{"date":"2026-06-19T06:45:16.859Z","method":"GET","url":"/products/search?name=lenovo","query":{"name":"lenovo"},"userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"}
+{"date":"2026-06-19T06:45:17.025Z","method":"GET","url":"/favicon.ico","query":{},"userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"}
+{"date":"2026-06-19T06:45:21.970Z","method":"GET","url":"/products/search?name=lenovo","query":{"name":"lenovo"},"userAgent":"vscode-restclient"}
+{"date":"2026-06-19T06:45:30.489Z","method":"GET","url":"/products/search?name=laptop","query":{"name":"laptop"},"userAgent":"vscode-restclient"}
+{"date":"2026-06-19T06:45:35.820Z","method":"GET","url":"/products/search?category=electronics","query":{"category":"electronics"},"userAgent":"vscode-restclient"}
+{"date":"2026-06-19T06:45:42.223Z","method":"PUT","url":"/products/","query":{},"userAgent":"vscode-restclient"}
+{"date":"2026-06-19T06:45:45.448Z","method":"PUT","url":"/products/","query":{},"userAgent":"vscode-restclient"}
+{"date":"2026-06-19T06:45:57.884Z","method":"GET","url":"/products","query":{},"userAgent":"vscode-restclient"}
+{"date":"2026-06-19T06:46:04.289Z","method":"PUT","url":"/products/","query":{},"userAgent":"vscode-restclient"}
+{"date":"2026-06-19T06:46:19.592Z","method":"GET","url":"/products","query":{},"userAgent":"vscode-restclient"}
+{"date":"2026-06-19T06:46:35.084Z","method":"PUT","url":"/products/6a34e56a1b95dc0ee4618134","query":{},"userAgent":"vscode-restclient"}
+{"date":"2026-06-19T06:46:40.172Z","method":"DELETE","url":"/products/6a34e56a1b95dc0ee4618134","query":{},"userAgent":"vscode-restclient"}
+{"date":"2026-06-19T06:46:42.726Z","method":"GET","url":"/products","query":{},"userAgent":"vscode-restclient"}
+{"date":"2026-06-19T06:53:14.521Z","method":"POST","url":"/products","query":{},"userAgent":"vscode-restclient"}
+{"date":"2026-06-19T06:54:15.661Z","method":"POST","url":"/products","query":{},"userAgent":"vscode-restclient"}
+{"date":"2026-06-19T06:54:18.020Z","method":"GET","url":"/products","query":{},"userAgent":"vscode-restclient"}

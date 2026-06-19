@@ -1,0 +1,32 @@
+### Додати товар
+### Потрібно ввести назву товару, категорію, кількість і ціну
+POST http://localhost:3000/products
+Content-Type: application/json
+
+{
+    "name": "Phone",
+    "category": "Electronics",
+    "quantity": 25,
+    "price": 22000
+}
+
+### Отримати всы товари
+GET http://localhost:3000/products
+
+### Пошук за назвою
+GET http://localhost:3000/products/search?name=laptop
+
+### Пошук за категорією
+GET http://localhost:3000/products/search?category=electronics
+
+### Оновити товар (в кінці вказувати ID товару)
+### Нижче також вказати характеристику цього товару і його нове значення - name, category, quantity або price)
+PUT http://localhost:3000/products/6a34e56a1b95dc0ee4618134
+Content-Type: application/json
+
+{
+    "quantity": 20
+}
+
+### Видалити товар (в кінці вказувати ID товару)
+DELETE http://localhost:3000/products/6a34e56a1b95dc0ee4618134
